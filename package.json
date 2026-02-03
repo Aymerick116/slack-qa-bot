@@ -17,9 +17,11 @@
 		"typescript": "^5.8.0"
 	},
 	"dependencies": {
+		"@anthropic-ai/sdk": "^0.32.1",
+		"@honeycombio/opentelemetry-node": "^0.7.2",
+		"@opentelemetry/api": "^1.8.0",
 		"@project-ajax/cli": ">=0.0.0",
 		"@project-ajax/sdk": ">=0.0.0",
-		"@slack/web-api": "^7.9.0",
-		"@anthropic-ai/sdk": "^0.32.1"
+		"@slack/web-api": "^7.9.0"
 	}
 }
