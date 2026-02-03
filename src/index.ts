@@ -652,7 +652,7 @@ async function processMessage(
 worker.sync("slackQABot", {
 	primaryKeyProperty: "Message ID",
 	mode: "incremental",
-	schedule: "1m", // Check for new messages every minute
+	// schedule: "1m", // Disabled - run manually only to avoid rate limits
 
 	schema: {
 		defaultName: "Slack Q&A Bot - Processed Messages",
